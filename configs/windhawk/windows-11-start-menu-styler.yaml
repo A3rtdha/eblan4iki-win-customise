@@ -1,0 +1,18 @@
+theme: TranslucentStartMenu
+disableNewStartMenuLayout: '1'
+styleConstants:
+  - ''
+controlStyles:
+  - target: ''
+    styles:
+      - ''
+themeResourceVariables:
+  - ''
+webContentStyles:
+  - target: ''
+    styles:
+      - ''
+webContentCustomJs: ''
+resourceVariables:
+  - variableKey: ''
+    value: ''

@@ -1,0 +1,9 @@
+theme: TranslucentShell
+styleConstants:
+  - ''
+controlStyles:
+  - target: ''
+    styles:
+      - ''
+themeResourceVariables:
+  - ''

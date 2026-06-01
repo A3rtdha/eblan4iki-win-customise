@@ -1,0 +1,5 @@
+notificationIconWidth: 20
+notificationIconRows: 0
+gridArrangement: columnFirstBottomToTop
+overflowIconWidth: 30
+overflowIconsPerRow: 5
